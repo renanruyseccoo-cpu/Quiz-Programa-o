@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz interativo sobre programação</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>Quiz</h1>
+
+    <!-- Login -->
+    <div id="login">
+      <input type="text" id="username" placeholder="Digite seu nome">
+      <button id="start-btn" class="primary">Iniciar Quiz</button>
+    </div>
+
+    <!-- Quiz -->
+    <div id="quiz-block" class="hidden">
+      <div id="question"></div>
+      <div id="answer-buttons" class="btn-container"></div>
+      <div class="controls">
+        <button id="confirm-btn" class="confirm">Confirmar resposta</button>
+        <button id="next-btn">Próxima</button>
+      </div>
+    </div>
+
+    <!-- Resultados -->
+    <div id="results" class="hidden">
+      <h3 id="score-text"></h3>
+      <p id="performance-text"></p>
+      <canvas id="resultChart" width="200" height="200"></canvas>
+      <h4>Histórico de resultados</h4>
+      <div id="history-list" class="history-container"></div>
+
+      <button id="restart-btn" class="primary">Jogar de novo</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+'''
